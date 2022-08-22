@@ -2,7 +2,6 @@
 
 Below is the list of libraries that make up de framework.
 
-
 Library | Description | Direct reference
 ---------|----------|---------
  _**Core libraries**_
