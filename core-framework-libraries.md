@@ -1,4 +1,4 @@
-# Core framework libraries
+# List framework libraries
 
 Below is the list of libraries that make up de framework.
 

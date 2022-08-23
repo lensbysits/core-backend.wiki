@@ -3,11 +3,11 @@
 - [Staring an application](#staring-an-application)
   - [Introduction](#introduction)
     - [Configuration](#configuration)
-  - [Starting a Console Application](#starting-a-console-application)
-    - [Add some business logic](#add-some-business-logic)
-  - [Starting a Web Application](#starting-a-web-application)
-    - [Use settings to configure a web application](#use-settings-to-configure-a-web-application)
-    - [Extend a web application](#extend-a-web-application)
+- [Starting a Console Application](#starting-a-console-application)
+  - [Add some business logic](#add-some-business-logic)
+- [Starting a Web Application](#starting-a-web-application)
+  - [Use settings to configure a web application](#use-settings-to-configure-a-web-application)
+  - [Extend a web application](#extend-a-web-application)
 
 ## Introduction
 
@@ -73,7 +73,7 @@ The framework heavily relies on appsettings.json. At a minimum such a file shoul
 }
 ```
 
-## Starting a Console Application
+# Starting a Console Application
 
 Starting a console application is as simple as deriving your program from `Lens.Core.App.Console.ProgramBase`. This looks like this:
 
@@ -88,7 +88,7 @@ public class Program : ProgramBase
 
 ```
 
-### Add some business logic
+## Add some business logic
 
 Now this app isn't doing anything yet. We should add some business logic to the application so that is actually does anything (like listening for some event, or use a timer to periodically trigger some logic). This is done adding services, either background services and/or regular services. Background-services are great for living in it's own thread and hosting a timer, but not so good for actual business logic. That business logic should really live inside services (like a PersonService or EmailService). These business logic services can then be injected into the background service where a timer lives (as an example). This way, when the timer ticks, all the backgroundservice needs to do is call the emailservice to chech for new emails.
 Registering those services looks like this:
@@ -143,7 +143,7 @@ public class Program : ProgramBase
 }
 ```
 
-## Starting a Web Application
+# Starting a Web Application
 
 Starting a web application is as simple as deriving your program from `Lens.Core.App.Web.ProgramBase<TStartup>`. This looks like this:
 
@@ -182,6 +182,6 @@ In a web application, when a request is received by a web-server (kestrel in our
 
 All the basic services and middleware are all taken care of by the `StartupBase`. But, as might be expected, in your `Startup` you can do some configuration on the existing logic and also add your own logic there (and you should, since you want to implement some business logic).
 
-### Use settings to configure a web application
+## Use settings to configure a web application
 
-### Extend a web application
+## Extend a web application
