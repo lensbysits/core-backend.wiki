@@ -12,8 +12,8 @@ In the following pages we will dive deeper into how you can use these libraries 
 
 ## What we will cover
 
-- [Libraries making up the core-framework](./core-framework-libraries)
-- [Starting a new application](./getting-started/application-startup)
+- [Starting a new application](./Application-startup)
+- [Libraries making up the core-framework](./Core-framework-libraries)
   - _[Describe the general startup process (setting up logging, setting up dependency injection, registering services, etc)]_
   - _{Describe the core packages used (MediatR, AutoMapper, Lamar IoC, Dapper, LinqKit, Serilog, ...)]_}
   - A new console application
