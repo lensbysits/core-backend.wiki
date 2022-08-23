@@ -177,7 +177,7 @@ The main diffence to a console application is that web applications make use of 
 
 Now, when it comes to a web application, there is a bit more to it then when creating a console application. For starters, there is way more to configure. This is inherent to ASP.net core and, in short, this is why:
 
-In a web application, when a request is received by a web-server (kestrel in our case), this request is handed off to a series of methods (middleware) that each can look a the request and run some logic accordingly. Each of these middlewares usually can be configured to influence how they behave. That is why we start by adding services to our dependency injection container. After that we actually add middleware to the pipeline.
+In a web application, when a request is received by a web-server (kestrel in our case), this request is handed off to a series of methods (middleware) that each can look a the request and run some logic accordingly. Each of these middlewares usually can be configured to influence how they behave. That is why we start by adding services to our dependency injection container. Those services are often required and used by the middleware to run their logic. After we added those services we actually add middleware to the pipeline.
 
 All the basic services and middleware are all taken care of by the `StartupBase`. But, as might be expected, in your `Startup` you can do some configuration on the existing logic and also add your own logic there (and you should, since you want to implement some business logic).
 
