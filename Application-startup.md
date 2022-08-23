@@ -168,8 +168,7 @@ public class Startup : StartupBase
         // Add business logic using services
         applicationSetup
             .Services
-                .AddHostedService<GraphSubscriber>()
-                .Configure<Settings>(applicationSetup.Configuration);
+                .AddHostedService<GraphSubscriber>();
     }
 }
 ```
