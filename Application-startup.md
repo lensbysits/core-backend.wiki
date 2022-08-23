@@ -1,6 +1,6 @@
-# Staring an application
+# Starting an application
 
-- [Staring an application](#staring-an-application)
+- [Starting an application](#starting-an-application)
   - [Introduction](#introduction)
     - [Configuration](#configuration)
 - [Starting a Console Application](#starting-a-console-application)
@@ -11,7 +11,7 @@
 
 ## Introduction
 
-Every application has a startup-phase where the behavior of an app in configured. Order in which this takes place matters and also sometimes gets confusing. Like do you first load your configuration, or do you first setup logging. If something goes wrong with loading configuration, you want to log that information, but if the way your logging is supposed to work comes from the configuration you're in a loop. That's why it is nice to have a base-library take care of all those details for you.
+Every application has a startup-phase where the behavior of an app in configured. Order in which this takes place matters and also sometimes gets confusing. For example: do you first load your configuration, or do you first setup logging? If something goes wrong with loading configuration, you want to log that information, but if the way your logging is supposed to work comes from the configuration you've got a chicken/egg problem. That's why it is nice to have a base-library take care of all those details for you.
 
 What every application does is the following:
 
